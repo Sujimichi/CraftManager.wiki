@@ -21,7 +21,7 @@ If you remove a setting from the .cfg file, it will be replaced with the default
   [**True**/False] - If true then keyboard shortcuts for save (ctrl+s), new (ctrl+n) and open (ctrl+o) will be available in the editors.
 
 * **screenshot_dir**  
-  [string, default: '<ksp_install>/dir_name'] - The path to a folder where CraftManager will load pictures from when presenting pictures to assign to a craft being uploaded to KerbalX and where pictures taken using CraftManager will be saved.  If the folder is inside the KSP install use '<ksp_install>/dir_name' otherwise use an absolute path (you can use either Linux or Windows separators).
+  [string, default: '<ksp_install>/Screenshots'] - The path to a folder where CraftManager will load pictures from when presenting pictures to assign to a craft being uploaded to KerbalX and where pictures taken using CraftManager will be saved.  If the folder is inside the KSP install use '<ksp_install>/dir_name' otherwise use an absolute path (you can use either Linux or Windows separators).
 
 * **show_craft_icon_in_details**  
   [True/**False**] - sets whether to display the craft thumbnail in the right hand 'craft details' panel.
